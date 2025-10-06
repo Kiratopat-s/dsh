@@ -1,0 +1,1 @@
+docker ps --format "ID: {{.ID}} | Name: {{.Names}} | Status: {{.Status}}"
